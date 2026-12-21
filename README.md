@@ -49,7 +49,6 @@ Referensi informasi permasalahan sampah:
 
 
 ### Peta Persebaran Lokasi Sampah
-Masukkan tangkapan layar peta yang menampilkan titik lokasi laporan di sini.
 <img width="215" height="324" alt="Screenshot 2026-12-21 195017" src="https://github.com/user-attachments/assets/73c4a198-4582-4ba9-bdd2-a4cbc14224d4" />
 
 
